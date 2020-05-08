@@ -1,4 +1,4 @@
-The connection close method is the follow:
+The connection `close` method is the follow:
 ```php
 close()
 ```
