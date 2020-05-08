@@ -1,6 +1,6 @@
 The connection `count` method is the follow:
 ```php
-count(string $from, string $what = '*', string $where = null) {
+count(string $from, string $what = '*', string $where = null)
 ```
 It receives 2 required parameter and 1 optional parameter.
 The **1<sup>st</sup> parameter** (required) is the name of the table where the select is being do.  
